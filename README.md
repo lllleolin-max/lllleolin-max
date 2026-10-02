@@ -7,13 +7,13 @@
 
 ### AI-assisted contributions · AI 协作说明
 
-I'm exploring AI-assisted code maintenance and pull requests as part of the real-world evaluation and data collection for **my own research project**. Code changes undergo **multiple rounds of AI auditing and cross-checking** using **GPT-6-Astra** with **Ultra** reasoning. I contribute ideas and take part in reviewing and revising the changes. My background is outside computer science, so mistakes and omissions may remain. **Corrections and guidance are always welcome.**
+I mainly use my **ChatGPT Pro (20×)** subscription to support my research. Sometimes, when my usage allowance is about to reset and I still have some left, I head to GitHub and use **Codex** to help others review code and submit pull requests. My aim is to **give back to open source, free of charge**, support and encourage its creators, and uphold the spirit of sharing and collaboration. Code changes undergo **multiple rounds of AI auditing and cross-checking** using **GPT-6-Astra** with **Ultra** reasoning. I contribute ideas and take part in reviewing and revising the changes. My background is outside computer science, so mistakes and omissions may remain. **Corrections and guidance are always welcome.**
 
-我正在尝试使用 AI 进行代码维护和提交 PR，为**自己的研究项目**开展实际检验和数据收集。使用模型为 **GPT-6-Astra**，思考深度为 **Ultra**。代码变更经过 **AI 的多轮审计与校对**，我本人参与审阅、修订和提出想法。由于我的背景并非计算机科学，仍难免有错误和疏漏，**欢迎大家不吝指教**。
+我订阅了 **ChatGPT Pro（20×）**，主要用于辅助科研。有时额度即将重置，但还没有用完，我就会来到 GitHub，让 **Codex** 帮助大家审查代码并提交 PR。我希望通过**公益、无偿的协作**，支持和鼓励开源作者，维护开放分享、互助共建的开源精神。使用模型为 **GPT-6-Astra**，思考深度为 **Ultra**。代码变更经过 **AI 的多轮审计与校对**，我本人参与审阅、修订和提出想法。由于我的背景并非计算机科学，仍难免有错误和疏漏，**欢迎大家不吝指教**。
 
-> Need help? **[@mention me](https://github.com/lllleolin-max)** in the issue or PR. If a PR isn't useful, feedback is welcome, and you can simply close it. I'm very happy to learn and improve.
+> Want to collaborate on improving and evolving your project? **[@mention me](https://github.com/lllleolin-max)** in an issue or PR. I'd be happy to help with **frontier AI models and deep reasoning**, **completely free**. If a PR isn't useful, feedback is welcome, and you can simply close it. I'm very happy to learn and improve.
 >
-> 如需帮助，欢迎在 Issue 或 PR 中直接 **@ 我**。如果某个 PR 没能帮上忙，欢迎反馈，也可以直接关闭；我非常乐意学习和改进。
+> 如果你希望我借助**最前沿的大模型与深度推理**，一起解决问题、改进并推动你的项目持续演进，欢迎在 Issue 或 PR 中直接 **[@ 我](https://github.com/lllleolin-max)**，**完全免费**。如果某个 PR 没能帮上忙，欢迎反馈，也可以直接关闭；我非常乐意学习和改进。
 
 <!-- MERGED-CONTRIBUTIONS:START -->
 ## Open-source contributions · 开源贡献
