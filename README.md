@@ -19,11 +19,11 @@ I mainly use my **ChatGPT Pro (20×)** subscription to support my research. Some
 ## Open-source contributions · 开源贡献
 
 <p>
-  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Alllleolin-max+-user%3Alllleolin-max&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-35-35665C?style=for-the-badge&labelColor=292F32" alt="35 merged upstream pull requests"></a>
-  <img src="https://img.shields.io/badge/Upstream_projects-8-35665C?style=for-the-badge&labelColor=292F32" alt="8 upstream projects with merged contributions">
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Alllleolin-max+-user%3Alllleolin-max&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-42-35665C?style=for-the-badge&labelColor=292F32" alt="42 merged upstream pull requests"></a>
+  <img src="https://img.shields.io/badge/Upstream_projects-10-35665C?style=for-the-badge&labelColor=292F32" alt="10 upstream projects with merged contributions">
 </p>
 
-**35 merged PRs across 8 upstream projects.** · **35 项已合并 PR，覆盖 8 个上游项目。**
+**42 merged PRs across 10 upstream projects.** · **42 项已合并 PR，覆盖 10 个上游项目。**
 
 <table>
 <tr>
@@ -67,8 +67,8 @@ I mainly use my **ChatGPT Pro (20×)** subscription to support my research. Some
 </td>
 <td width="50%" valign="top">
   <h3><a href="https://github.com/HKUDS/RAG-Anything">RAG-Anything</a></h3>
-  <p><strong>2 merged PRs</strong> · Multimodal retrieval</p>
-  <p>Decode local image paths and preserve document IDs during extraction.<br>正确解码本地图片路径，并在提取时保留文档 ID。</p>
+  <p><strong>7 merged PRs</strong> · Multimodal retrieval</p>
+  <p>Improve document parsing and page references, honor visual query options, and make initialization and incremental processing more reliable.<br>改进文档解析与页码引用，遵循视觉查询选项，并提高初始化和增量处理的可靠性。</p>
   <a href="https://github.com/HKUDS/RAG-Anything/pulls?q=is%3Apr+is%3Amerged+author%3Alllleolin-max">Explore contributions →</a>
 </td>
 </tr>
@@ -86,10 +86,24 @@ I mainly use my **ChatGPT Pro (20×)** subscription to support my research. Some
   <a href="https://github.com/vercel/streamdown/pull/618">Read the contribution →</a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/qdrant/qdrant-client">Qdrant Python Client</a></h3>
+  <p><strong>1 merged PR</strong> · Vector search</p>
+  <p>Keep local collection settings independent when templates are reused.<br>复用模板时保持各本地集合的配置独立。</p>
+  <a href="https://github.com/qdrant/qdrant-client/pull/1521">Read the contribution →</a>
+</td>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/scikit-hep/hist">Hist</a></h3>
+  <p><strong>1 merged PR</strong> · Scientific Python</p>
+  <p>Catch duplicate category names before they overwrite histogram groups.<br>检测重复分类名称，防止直方图分组被覆盖。</p>
+  <a href="https://github.com/scikit-hep/hist/pull/728">Read the contribution →</a>
+</td>
+</tr>
 </table>
 
 <details>
-<summary><strong>Explore all 35 merged PRs · 展开完整贡献记录</strong></summary>
+<summary><strong>Explore all 42 merged PRs · 展开完整贡献记录</strong></summary>
 
 ### VitePress
 
@@ -142,6 +156,12 @@ I mainly use my **ChatGPT Pro (20×)** subscription to support my research. Some
 - [#359](https://github.com/HKUDS/RAG-Anything/pull/359) — Decode local Markdown image paths · 正确解码本地 Markdown 图片路径
 - [#360](https://github.com/HKUDS/RAG-Anything/pull/360) — Preserve chunk document IDs during extraction · 提取时保留分块的文档 ID
 
+- [#362](https://github.com/HKUDS/RAG-Anything/pull/362) — Honor context-only and prompt-only modes in visual queries · 让视觉查询正确响应仅返回上下文或提示词的请求
+- [#363](https://github.com/HKUDS/RAG-Anything/pull/363) — Use Docling’s source page numbers · 采用 Docling 的原始页码，让引用指向正确页面
+- [#364](https://github.com/HKUDS/RAG-Anything/pull/364) — Serialize initialization and retry failed cache setup · 避免并发重复初始化，并允许缓存初始化失败后重试
+- [#365](https://github.com/HKUDS/RAG-Anything/pull/365) — Reparse documents when parser settings change · 解析设置变化后重新处理文档，避免沿用过期结果
+- [#366](https://github.com/HKUDS/RAG-Anything/pull/366) — Preserve operator boundaries in Word equation conversion · 修复 Word 公式转换时运算符与变量粘连造成的 LaTeX 错误
+
 ### SmartSub
 
 - [#481](https://github.com/buxuku/SmartSub/pull/481) — Report failed translation-provider tests accurately · 准确报告翻译服务测试失败
@@ -150,9 +170,25 @@ I mainly use my **ChatGPT Pro (20×)** subscription to support my research. Some
 
 - [#618](https://github.com/vercel/streamdown/pull/618) — Preserve literal HTML in Markdown table exports · Markdown 表格导出保留 HTML 字面文本
 
+### Qdrant Python Client
+
+- [#1521](https://github.com/qdrant/qdrant-client/pull/1521) — Isolate local collection configuration from reused templates · 隔离本地集合配置与复用模板，避免修改一处影响其他集合
+
+### Hist
+
+- [#728](https://github.com/scikit-hep/hist/pull/728) — Reject duplicate names when expanding categorical axes · 检测分类轴展开时的重名，防止分组结果被静默覆盖
+
 </details>
 
 [All merged contributions →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Alllleolin-max+-user%3Alllleolin-max&type=pullrequests) · [Work in progress →](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Alllleolin-max+-user%3Alllleolin-max&type=pullrequests)
 
-<sub>Only merged upstream PRs are counted; my own repositories and unmerged PRs are excluded. Merged does not necessarily mean released. Verified September 30, 2026 (UTC+8).<br>仅统计已合并的对外贡献，不含个人仓库及未合并 PR；合并不代表已经发布。核验日期：2026 年 9 月 30 日（北京时间）。</sub>
+<sub>Only merged upstream PRs are counted; my own repositories and unmerged PRs are excluded. Merged does not necessarily mean released. Verified December 3, 2026 (UTC+8).<br>仅统计已合并的对外贡献，不含个人仓库及未合并 PR；合并不代表已经发布。核验日期：2026 年 12 月 3 日（北京时间）。</sub>
+
+### EasyRead collaboration · EasyRead 协作
+
+I co-authored changes for folder-based PDF import and paper classification based on readers' criteria, with supporting passages from the papers. Both contributions are included in EasyRead v1.5.1.<br>
+我参与了文件夹自动导入 PDF，以及按读者自定标准整理文献并核对原文依据的改动。两项成果均已随 EasyRead v1.5.1 发布。
+
+[Folder import #183](https://github.com/Edwardxlai/easyread/pull/183) · [Paper classification #189](https://github.com/Edwardxlai/easyread/pull/189) · [v1.5.1 release](https://github.com/Edwardxlai/easyread/releases/tag/v1.5.1)
+
 <!-- MERGED-CONTRIBUTIONS:END -->
